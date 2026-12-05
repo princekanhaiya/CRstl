@@ -1,6 +1,6 @@
 # CRstl (Qualcomm) – Privacy Policy
 
-**Effective date:** 3 December 2026 (CRstl 5.3)
+**Effective date:** 5 December 2026 (CRstl 5.4)
 
 CRstl ("CR Standard Template") is a browser extension for Qualcomm employees. It helps them write complete bug reports
 in Qualcomm's internal bug-tracking tool, and shows test results in Qualcomm's internal test tool in an easier-to-read
@@ -58,6 +58,11 @@ or sends them.
 
 CRstl keeps the user's settings, the bug report template, the user's most-used list values and the AI access key in
 the browser's extension storage on the user's own computer. The AI access key is never sent to the tools portal.
+
+While a bug report is being written, CRstl also keeps a copy of it (its title, description and form choices) on the
+user's own computer, so it can be restored after a page reload, a browser crash or a sign-in timeout. This copy is
+never sent anywhere. It is deleted when the report is created, when the user clicks Discard, or after seven days, and
+it can be switched off in Settings ("Keep unsaved CR text").
 
 ## What CRstl does not do
 
